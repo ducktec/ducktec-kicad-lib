@@ -1,10 +1,6 @@
 # ducktec-kicad-lib
 
-A collection of custom-created symbols, footprints, and 3D models for KiCad.
-
-The symbols, footprints, and 3d models are created according to the manufacturer's specifications. For the 3d models, the FreeCAD source files are provided in the `3d/source/` directory.
-
-For some components, only symbols and footprints are provided, and no 3D models.
+A collection of custom-created symbols and footprints for KiCad for various components that I use in my circuit board projects.
 
 ## License
 

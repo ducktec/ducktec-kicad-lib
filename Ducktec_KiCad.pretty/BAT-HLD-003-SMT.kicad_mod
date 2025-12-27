@@ -1,0 +1,237 @@
+(footprint "BAT-HLD-003-SMT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Battery Retainer Coin, 20.0mm 1 Cell SMT (SMD) Tab, 2016, 2020, 2025, 2032")
+	(property "Reference" "REF**"
+		(at 5.588 -17.248 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f6d387a7-aac3-4265-8999-65f401b9d94d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "BAT-HLD-003-SMT"
+		(at 5.588 -15.748 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "848c67f3-06dc-4e17-991b-cc875be8afa0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=C-BAT-HLD-003-SMT&DocType=Customer%20Drawing&DocLang=English&DocFormat=pdf&PartCntxt=BAT-HLD-003-SMT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0461e304-1d9c-4d64-98bd-a37a1a2878b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Battery Retainer Coin, 20.0mm 1 Cell SMT (SMD) Tab, 2016, 2020, 2025, 2032"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec282ab5-d2ca-4dcd-9f47-406fe9de5da3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -10.555233 6.287699)
+		(end -10.555233 3.429)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7d584de6-ac05-47a4-919c-0440855387ad")
+	)
+	(fp_line
+		(start -10.414 -3.81)
+		(end -3.175 -9.906)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2b840bd9-8026-4545-ace2-22797a557280")
+	)
+	(fp_line
+		(start -3.175 -9.906)
+		(end 0 -9.906)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5e4fb8b7-265e-429c-b2aa-ebd6caf98382")
+	)
+	(fp_line
+		(start 3.175 -9.906)
+		(end 0 -9.906)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "38492c43-e36d-4565-a423-897f95b5b5f6")
+	)
+	(fp_line
+		(start 10.414 -3.81)
+		(end 3.175 -9.906)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f9ede85a-5e4e-45cd-824a-5fb04b6b580a")
+	)
+	(fp_line
+		(start 10.555233 6.287699)
+		(end 10.555233 3.429)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "96ef226f-6678-4673-9df9-84d92481027b")
+	)
+	(fp_arc
+		(start -5.135474 7.94911)
+		(mid -8.459563 9.122045)
+		(end -10.555233 6.287699)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "285c5047-ba30-4147-9f16-ffe949715d9f")
+	)
+	(fp_arc
+		(start -5.133049 7.950873)
+		(mid -5.056752 7.848157)
+		(end -4.9784 7.747)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "102bd627-b1b5-410c-863b-15ef0d1f4816")
+	)
+	(fp_arc
+		(start 4.9784 7.747)
+		(mid 5.056752 7.848157)
+		(end 5.133049 7.950873)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c81f3563-4359-41c1-b9f3-b38ab7412bc2")
+	)
+	(fp_arc
+		(start 10.555233 6.287699)
+		(mid 8.459564 9.122045)
+		(end 5.135474 7.94911)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2f5f3171-8cee-445b-9d11-904256e24991")
+	)
+	(fp_rect
+		(start -16 -10.15)
+		(end 16 10.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9438f5af-60a9-41fe-ab42-b1ec80a896c1")
+	)
+	(fp_rect
+		(start -15.35 -2.55)
+		(end -10.65 2.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "951cb826-c3ce-4d41-a329-da7bf3a6ecc4")
+	)
+	(fp_rect
+		(start -10.55 -9.9)
+		(end 10.55 9.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d8dbc5bc-9c0e-4747-9dee-e4bc90552d8e")
+	)
+	(fp_rect
+		(start 10.65 -2.55)
+		(end 15.35 2.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "44dd10e6-127e-4660-8262-a23d5d8d2e66")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.588 -14.248 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3767d2e1-7064-4b29-b0e3-ace7b3bf1954")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -12.9 0)
+		(size 5.7 6.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0c50fb24-4f04-4a60-9430-4861b415606a")
+	)
+	(pad "2" smd rect
+		(at 12.9 0)
+		(size 5.7 6.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f52a05a-d1cd-4bc0-8130-7e0a0dfd260a")
+	)
+	(pad "3" smd circle
+		(at 0 0)
+		(size 17.9 17.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f6369478-a17d-4cd6-beee-621d9280c974")
+	)
+	(embedded_fonts no)
+)

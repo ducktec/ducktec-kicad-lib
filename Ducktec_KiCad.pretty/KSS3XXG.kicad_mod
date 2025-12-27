@@ -1,0 +1,176 @@
+(footprint "KSS3XXG"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Button Subminiature SMT Side Actuated ")
+	(property "Reference" "REF**"
+		(at 0 -2.54 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "e4331f06-40ce-4f2a-8edb-784907a0d2f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "KSS3XXG"
+		(at 0 3.8594 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bad69280-7cf1-41b7-be48-b868fa9e8277")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.com/catalog/specsheets/Littelfuse_CU39M3GA01FP-Q.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2e1fe900-ca98-4717-b9e8-4de7e70b568b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Button Subminiature SMT Side Actuated "
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91553a67-52a2-421f-a001-cbcd417fa0cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.778 -1.524)
+		(end 1.778 -1.524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b0d90b61-42c9-4a61-abc2-8abc610c780a")
+	)
+	(fp_line
+		(start -1.778 1.524)
+		(end -1.27 1.524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c91c1a66-c1e4-4d7d-8a40-286ee6e51a99")
+	)
+	(fp_line
+		(start -1.27 1.524)
+		(end -1.27 2.794)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0c977021-44e2-4e0b-95d2-a2294fa22615")
+	)
+	(fp_line
+		(start -1.27 2.794)
+		(end 1.27 2.794)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "336ee1d8-e211-481d-9163-fb0d18ec9d6c")
+	)
+	(fp_line
+		(start 1.27 1.524)
+		(end 2.032 1.524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f479dd96-de6e-4446-8529-1ddc1d13c621")
+	)
+	(fp_line
+		(start 1.27 2.794)
+		(end 1.27 1.524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b5468c04-0765-4f28-982f-4d2b2d322857")
+	)
+	(fp_rect
+		(start -3.9 -1.905)
+		(end 3.9 3.175)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "054fb570-a002-4fe5-8204-85305498b615")
+	)
+	(fp_rect
+		(start -3.5 -1.55)
+		(end 3.5 1.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9c2249a5-fed8-499a-b801-47f61374d868")
+	)
+	(fp_rect
+		(start -1.25 1.55)
+		(end 1.25 2.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ccfe9b1e-0403-4368-8efe-85f264818606")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.3594 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "562955ad-3681-4ec3-8f04-f7ca5e1eef45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.875 0)
+		(size 1.55 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1f063063-4ee6-4a71-83cc-3546ece1fdd5")
+	)
+	(pad "2" smd rect
+		(at 2.875 0)
+		(size 1.55 3.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3bf554eb-ceec-4bfc-8d3b-36c2210a0584")
+	)
+	(embedded_fonts no)
+)

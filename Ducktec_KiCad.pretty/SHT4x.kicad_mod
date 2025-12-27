@@ -1,0 +1,192 @@
+(footprint "SHT4x"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Temperature & Humidity Sensor")
+	(property "Reference" "REF**"
+		(at 0.1016 -2.794 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "3c8e194a-df1a-4e9e-b527-2a0eab087a3a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SHT4x"
+		(at 0 2.1844 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "46e23a7b-88fd-484e-9f0b-1589824769d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://sensirion.com/media/documents/33FD6951/67EB9032/HT_DS_Datasheet_SHT4x_5.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f149b195-f2e7-4e4b-bf8a-ab8d60364f72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Temperature & Humidity Sensor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b63b5aa3-8827-4bd1-9fad-3732105a6f59")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8636 -0.8636)
+		(end -0.6096 -0.8636)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "719c1fd6-98f1-48df-b256-3c154c75deda")
+	)
+	(fp_line
+		(start -0.8636 -0.635)
+		(end -0.8636 -0.8636)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2919ab4d-cf1f-41ae-82ea-79bfb7762d05")
+	)
+	(fp_line
+		(start -0.8636 -0.1524)
+		(end -0.8636 0.1524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "dfb53b08-16f6-4b48-9e55-574ebbe1399f")
+	)
+	(fp_line
+		(start 0.8636 -0.1524)
+		(end 0.8636 0.1524)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5c70f8ea-e093-493f-be4a-778bcb62891c")
+	)
+	(fp_line
+		(start 0.8636 0.8636)
+		(end 0.6096 0.8636)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2add5466-0050-4a1b-b205-8c8061a24f9e")
+	)
+	(fp_line
+		(start 0.8636 0.8636)
+		(end 0.8636 0.635)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "afd840c9-dda6-4b52-a35b-031433db6bdd")
+	)
+	(fp_circle
+		(center -1.0668 -0.9144)
+		(end -0.9908 -0.9144)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "ba0b77f7-743b-49ab-b0c8-f109cd673ee4")
+	)
+	(fp_rect
+		(start -1.125 -1.125)
+		(end 1.125 1.125)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "57588e8b-154c-4774-93c5-cf7dfb69ff65")
+	)
+	(fp_rect
+		(start -0.75 -0.75)
+		(end 0.75 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2f417cdb-7a7d-48c6-9c89-79750ab2cd7e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.064 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ca434602-89e1-4aca-acd9-55f1551922a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.7 -0.4)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "da8766d2-771a-4c72-b404-3e28750e3a4f")
+	)
+	(pad "2" smd roundrect
+		(at -0.7 0.4)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0b8d944f-9f36-46dd-bd8b-fda62a507ff7")
+	)
+	(pad "3" smd roundrect
+		(at 0.7 0.4)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "7d6add60-8774-40cd-b7cd-f208c27787b3")
+	)
+	(pad "4" smd roundrect
+		(at 0.7 -0.4)
+		(size 0.5 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "de88a92c-048b-4f84-92da-4e31af0c0dc8")
+	)
+	(embedded_fonts no)
+)

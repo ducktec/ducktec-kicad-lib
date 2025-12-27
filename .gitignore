@@ -38,3 +38,9 @@ fp-info-cache
 
 # Local project settings
 *.kicad_prl
+
+# Internal 3d files
+3d_internal/
+
+# MacOs system files
+.DS_Store

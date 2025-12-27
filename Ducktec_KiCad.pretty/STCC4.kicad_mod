@@ -1,0 +1,195 @@
+(footprint "STCC4"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CO2 Sensor")
+	(property "Reference" "REF**"
+		(at 0 -2.8956 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8b7aa020-26b2-4614-be66-7d9974a2618c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "STCC4"
+		(at 0 2.9718 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "70e43855-f857-4901-a87b-d7ae11bace5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://sensirion.com/media/documents/6AED4B15/69295E41/CD_DS_STCC4_D1.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "825cfb55-3a32-4cc8-b3ef-ac597c2bb58f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "CO2 Sensor"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bfcd2fb4-2c49-4144-be42-b83d2569e84f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.6383 -2.1336)
+		(end -0.8509 -2.1336)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5fbb1182-b2a5-4f57-aaae-a786a87c92a8")
+	)
+	(fp_line
+		(start -1.6383 -1.3716)
+		(end -1.6383 -2.1336)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4adf5955-9e1b-4aac-b687-8cf6428b734c")
+	)
+	(fp_line
+		(start 1.6256 1.4986)
+		(end 1.6256 2.1336)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5aab1bca-fb77-4cb5-a9b9-d06ce39d975e")
+	)
+	(fp_line
+		(start 1.6256 2.1336)
+		(end 1.1938 2.1336)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d4e74e5e-2b5e-46a9-94aa-b33bee147004")
+	)
+	(fp_circle
+		(center -1.905 -1.8796)
+		(end -1.829 -1.8796)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "fd6e47c0-0184-423f-817a-32aeacb19854")
+	)
+	(fp_rect
+		(start -2.25 -2.75)
+		(end 2.25 2.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0b4faebb-3c07-41e4-9e2c-44766210004a")
+	)
+	(fp_rect
+		(start -1.5 -2)
+		(end 1.5 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c40f7a0b-e981-42b5-997d-fe5613a5b65b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 4.6736 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4df69fea-2835-4f35-9be6-c468e2a065f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.025 -1.15)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.3058823529)
+		(chamfer top_left)
+		(uuid "718bf7c7-22c4-446a-b093-f585652ce370")
+	)
+	(pad "2" smd rect
+		(at -1.025 0)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "729aaf19-355e-45e8-ada0-4915cce34385")
+	)
+	(pad "3" smd rect
+		(at -1.025 1.15)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4c4df4db-efac-4aae-8198-4253a0d33f66")
+	)
+	(pad "4" smd rect
+		(at 0 1.525)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fa53b2c6-7139-4619-a1fb-254f1cfb0973")
+	)
+	(pad "5" smd rect
+		(at 1.025 1.15)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "735793d9-0867-4568-8501-6df53a9ab0b9")
+	)
+	(pad "6" smd rect
+		(at 1.025 0)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2f911c55-924d-4e86-b424-bce99efe5bb8")
+	)
+	(pad "7" smd rect
+		(at 1.025 -1.15)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ad9cab48-991a-406d-bbbd-46f7cb58e29b")
+	)
+	(pad "8" smd rect
+		(at 0 -1.525)
+		(size 0.85 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d3437285-98b4-45de-ab86-fd1a2eddeff4")
+	)
+	(embedded_fonts no)
+)
